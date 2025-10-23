@@ -13,8 +13,12 @@ __all__ = ['DefaultAlgorithm']
 
 @final
 class DefaultAlgorithm(metaclass=multimeta):
-    def __new__(cls, system: CommonSystem) -> CommonSystemAlgorithm:
-        return DefaultCommonSystemAlgorithm()
 
-    def __new__(cls, system: TridiagonalMatrixSystem) -> TridiagonalMatrixSystemAlgorithm:  # type: ignore
-        return DefaultTridiagonalMatrixSystemAlgorithm()
+    def __new__(cls, system: CommonSystem) ->CommonSystemAlgorithm:
+        """TODO: Implement this function"""
+        return DefaultCommonSystemAlgorithm(system)
+
+    def __new__(cls, system: TridiagonalMatrixSystem
+        ) ->TridiagonalMatrixSystemAlgorithm:
+        """TODO: Implement this function"""
+        return DefaultTridiagonalMatrixSystemAlgorithm(system)
