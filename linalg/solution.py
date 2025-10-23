@@ -36,6 +36,7 @@ class Solution(AnyVector):
 
     @property
     def algorithm(self):
+        """TODO: Implement this function"""
         return self.__algorithm
 
     def __repr__(self):
